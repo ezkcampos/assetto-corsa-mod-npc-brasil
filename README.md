@@ -1,2 +1,170 @@
-# assetto-corsa-mod-npc-brasil
-Carros brasileiros para Assetto Corsa - NPC Pack
+<div align="center">
+
+# NPC Brasil
+
+**Carros comuns das ruas brasileiras para o Assetto Corsa**
+
+![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb) ![Status](https://img.shields.io/badge/status-em%20prepara%C3%A7%C3%A3o-f0ad4e)
+
+<img src="imagens/gol.jpg" width="49%"> <img src="imagens/civic-si-2007.jpg" width="49%">
+
+</div>
+
+Aquele carro que você vê todo dia no trânsito, na garagem do vizinho ou nas fotos antigas da família. O NPC Brasil leva esses carros para a pista, com interior completo, painel que funciona e as cores de fábrica de cada um.
+
+> [!NOTE]
+> A versão **0.1.0** ainda está sendo preparada. Quando sair, o download fica em [**Releases**](../../releases).
+
+## Carros do Pack 1
+
+| Carro | Ano | Motor | Potência | Peso |
+|---|:---:|:---:|:---:|:---:|
+| [Volkswagen Gol Special](#gol) | 1999 | 1.0 | 54 cv | 910 kg |
+| [Chevrolet Corsa Wind MPFI](#corsa) | 1997 | 1.0 | 60 cv | 904 kg |
+| [Chevrolet Celta Life](#celta) | 2009 | 1.0 | 77 cv | 890 kg |
+| [Peugeot 206 Selection](#206) | 2002 | 1.0 16V | 70 cv | 937 kg |
+| [Honda Fit LXL](#fit) | 2004 | 1.4 | 80 cv | 1.045 kg |
+| [Chevrolet Kadett GSi](#kadett) | 1993 | 2.0 | 121 cv | 1.100 kg |
+| [Honda Civic Si](#civic07) | 2007 | 2.0 i-VTEC | 192 cv | 1.322 kg |
+| [Honda Civic Si reestilizado](#civic10) | 2010 | 2.0 i-VTEC | 192 cv | 1.322 kg |
+| [Fiat Uno CS Top](#uno) | 1989 | 1.5 | 90 cv | 850 kg |
+
+<a id="gol"></a>
+### Volkswagen Gol Special 1.0 · 1999
+
+<img src="imagens/gol.jpg" width="100%">
+
+Quando a Geração III chegou, a Volkswagen manteve o "Bolinha" em produção numa versão básica e barata. Era o Gol de quem precisava de um carro para trabalhar.
+
+**Cores:** Azul Netuno · Branco Geada · Verde Saturno · Vermelho Clássico
+
+<a id="corsa"></a>
+### Chevrolet Corsa Wind 1.0 MPFI · 1997
+
+<img src="imagens/corsa.jpg" width="100%">
+
+Num tempo de populares quadrados, ele era redondo e já vinha com injeção eletrônica. Teve fila de espera, ágio e até a GM na TV pedindo calma aos compradores.
+
+**Cores:** Azul Gross · Branco Mahler · Prata Bonnat · Preto Liszt · Verde West · Vermelho Breton
+
+<a id="celta"></a>
+### Chevrolet Celta Life 1.0 · 2009
+
+<img src="imagens/celta.jpg" width="100%">
+
+Nasceu do projeto Arara Azul, que inaugurou a fábrica de Gravataí. Simples, leve e barato de manter, foi o primeiro carro de muita gente.
+
+**Cores:** Branco Mahler · Prata Polaris · Preto Liszt · Vermelho Lyra
+
+<a id="206"></a>
+### Peugeot 206 Selection 1.0 16V · 2002
+
+<img src="imagens/206.jpg" width="100%">
+
+O primeiro carro da fábrica de Porto Real. O Selection era a versão de entrada, a que pôs muita gente ao volante de um Peugeot pela primeira vez.
+
+**Cores:** Blanc Banquise · Bleu de Chine · Bleu Recife · Gris Aluminium · Noir · Rouge Lucifer
+
+<a id="fit"></a>
+### Honda Fit LXL 1.4 · 2004
+
+<img src="imagens/fit.jpg" width="100%">
+
+O tanque fica debaixo dos bancos da frente, e por isso cabe muito mais coisa nele do que o tamanho sugere. Econômico, espaçoso e difícil de quebrar.
+
+**Cores:** Milano Red · Satin Silver · Taffeta White · Vivid Blue Pearl
+
+<a id="kadett"></a>
+### Chevrolet Kadett GSi 2.0 · 1993
+
+<img src="imagens/kadett.jpg" width="100%">
+
+O esportivo da Chevrolet para encarar o Gol GTi, com injeção multiponto e o famoso painel digital, que funciona aqui também.
+
+**Cores:** Branco Nepal · Prata Argenta · Vermelho Creta
+
+<a id="civic07"></a>
+### Honda Civic Si · 2007
+
+<img src="imagens/civic-si-2007.jpg" width="100%">
+
+O carro mais potente produzido em série no Brasil na época. O K20Z3 só mostra toda a força perto das 8.000 rotações.
+
+**Cores:** Prata Global · Preto Nighthawk · Vermelho Rally
+
+<a id="civic10"></a>
+### Honda Civic Si reestilizado · 2010
+
+<img src="imagens/civic-si-2010.jpg" width="100%">
+
+Novo para-choque, grade preta e rodas diferentes, sem mexer no motor nem no câmbio manual de seis marchas. O último Si sedã nacional.
+
+**Cores:** Prata Global · Preto Nighthawk · Vermelho Rally
+
+<a id="uno"></a>
+### Fiat Uno CS Top 1.5 · 1989
+
+Série que comemorou o primeiro milhão de Fiats feitos em Betim. Foto e história completa em breve.
+
+## O que você precisa
+
+| | Para quê |
+|---|---|
+| [Assetto Corsa](https://store.steampowered.com/app/244210/) (PC) | O jogo |
+| [Content Manager](https://acstuff.club/app/) | Instalar os carros e o CSP com facilidade |
+| [Custom Shaders Patch (CSP)](https://acstuff.club/patch/) | Painel, setas, faróis e luz de ré dos carros |
+| [Japanese Pack](https://store.steampowered.com/app/467980/) (DLC) | Som dos dois Civic Si |
+| [Dream Pack 1](https://store.steampowered.com/app/347990/) (DLC) | Som do Uno |
+
+Os sons são do próprio Assetto Corsa, escolhidos pelo motor mais parecido com o de cada carro. Os outros seis carros usam sons do jogo base, sem precisar de DLC.
+
+O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda não foram testadas.
+
+## Como instalar
+
+*Tutorial provisório: pode mudar até o lançamento.*
+
+**1. Instale o CSP**, se ainda não tiver
+1. Abra o Content Manager.
+2. Vá em **Settings → Custom Shaders Patch**.
+3. Instale a versão recomendada e reinicie o Content Manager.
+
+**2. Instale os carros**
+1. Baixe o arquivo do pack em [Releases](../../releases). Não precisa extrair.
+2. Arraste o arquivo para a janela do Content Manager.
+3. Clique no menu de três riscos, no canto superior direito, e depois em **Install**.
+
+**3. Dirija**
+1. Abra a lista de carros e procure por `Ezequiel Paddock Secreto`.
+2. Escolha o carro, a cor e a pista.
+
+<details>
+<summary><b>Instalar sem o Content Manager</b></summary>
+
+1. Extraia o arquivo do pack.
+2. Copie as pastas que começam com `ez_` para `steamapps\common\assettocorsa\content\cars`.
+3. Abra o jogo. O CSP continua sendo necessário para o painel e as luzes.
+
+</details>
+
+## Problemas comuns
+
+| O que aconteceu | O que fazer |
+|---|---|
+| Painel apagado ou setas que não piscam | Confira se o CSP está instalado e ativo |
+| Civic Si ou Uno sem som | Confira se a DLC da tabela acima está instalada |
+| O carro não aparece na lista | Confira se a pasta `ez_...` está direto dentro de `content\cars` |
+
+## Versões
+
+- **0.1.0** (em preparação): primeira versão pública, com os nove carros do Pack 1.
+
+---
+
+<div align="center">
+
+Feito por **Ezequiel Paddock Secreto**
+
+<sub>Projeto de fã, gratuito e sem ligação com as montadoras nem com a Kunos Simulazioni. As marcas pertencem aos seus donos.</sub>
+
+</div>
