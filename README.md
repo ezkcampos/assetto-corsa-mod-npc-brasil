@@ -145,7 +145,12 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 3. Se o Windows mostrar um aviso, é porque o arquivo veio da internet. Você pode abri-lo no Bloco de Notas e ler o que ele faz antes de rodar.
 
 **4. Dirija**
-1. Abra a lista de carros e procure por `Ezequiel Paddock Secreto`.
+1. Na lista de carros, procure pela marca:
+   - **Chevrolet:** Celta Life 1.0, Corsa Wind 1.0 MPFI e Kadett GSi 2.0
+   - **Fiat:** Uno CS Top 1.5 (CDR)
+   - **Honda:** Civic Si 2007 e Civic Si 2010
+   - **Peugeot:** 206 Selection 1.0 16V
+   - **Volkswagen:** Gol Special 1.0
 2. Escolha o carro, a cor e a pista.
 
 <details>
