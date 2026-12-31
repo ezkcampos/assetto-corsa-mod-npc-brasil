@@ -27,7 +27,7 @@ Aquele carro que você vê todo dia no trânsito, na garagem do vizinho ou nas f
 | [Chevrolet Kadett GSi](#kadett) | 1993 | 2.0 | 121 cv | 1.100 kg |
 | [Honda Civic Si](#civic07) | 2007 | 2.0 i-VTEC | 192 cv | 1.322 kg |
 | [Honda Civic Si reestilizado](#civic10) | 2010 | 2.0 i-VTEC | 192 cv | 1.322 kg |
-| [Fiat Uno CS Top](#uno) | 1989 | 1.5 | 90 cv | 850 kg |
+| [Fiat Uno CS Top "CDR"](#uno) | 1989 | 1.5 | 90 cv | 850 kg |
 
 <a id="gol"></a>
 ### Volkswagen Gol Special 1.0 · 1999
@@ -102,9 +102,15 @@ Novo para-choque, grade preta e rodas diferentes, sem mexer no motor nem no câm
 **Cores:** Prata Global · Preto Nighthawk · Vermelho Rally
 
 <a id="uno"></a>
-### Fiat Uno CS Top 1.5 · 1989
+### Fiat Uno CS Top 1.5 "CDR" · 1989
 
-Série que comemorou o primeiro milhão de Fiats feitos em Betim. Foto e história completa em breve.
+<img src="imagens/uno.jpg" width="100%">
+
+Este Uno é uma homenagem ao canal [carro de review](https://www.youtube.com/@carrodereview). É a nossa versão do CS Top deles: prata queimado de sol, frente baixa sem grade, lanternas de cristal, rodas do Tempra e cintos vermelhos. A ferrugem e os amassados fazem parte.
+
+Os adesivos espalhados pelos carros do pack também são uma homenagem ao canal. Procure em todos!
+
+*Homenagem de fã, sem vínculo oficial com o canal.*
 
 ## O que você precisa
 
