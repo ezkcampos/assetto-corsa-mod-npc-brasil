@@ -4,7 +4,7 @@
 
 **Carros comuns das ruas brasileiras para o Assetto Corsa**
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb) [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-f0b400)](LICENSE)
 
 <img src="imagens/capa.jpg" width="100%">
 
@@ -175,6 +175,12 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 ## Versões
 
 - **0.1.0**: primeira versão pública, com os oito carros do Pack 1.
+
+## Licença
+
+O NPC Brasil usa a [licença MIT](LICENSE). Você pode usar, modificar e redistribuir, desde que mantenha o aviso de autoria.
+
+A licença não inclui as marcas e os logotipos das montadoras nem os adesivos do canal carro de review, que pertencem aos seus donos.
 
 ---
 
