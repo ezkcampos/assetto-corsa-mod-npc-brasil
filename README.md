@@ -184,6 +184,16 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 - **Criação:** Ezequiel, do canal [Paddock Secreto](https://www.youtube.com/@paddock_secreto), com gameplays, desafios e histórias do automobilismo. Se curtiu o mod, passa lá e se inscreve!
 - **Homenagem:** canal [carro de review](https://www.youtube.com/@carrodereview), que inspirou o Uno CS Top "CDR" e os adesivos.
 
+### Vai usar em vídeo ou postar em outro lugar?
+
+Por favor, dê os créditos para o **Paddock Secreto**. É só copiar e colar na descrição:
+
+```text
+NPC Brasil, por Paddock Secreto
+Canal: https://www.youtube.com/@paddock_secreto
+Download: https://github.com/ezkcampos/assetto-corsa-mod-npc-brasil
+```
+
 ## Licença
 
 © 2026 Ezequiel Paddock Secreto. O NPC Brasil usa a licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) ([texto completo](LICENSE)).
