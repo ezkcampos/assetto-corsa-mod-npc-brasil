@@ -4,7 +4,7 @@
 
 **Carros comuns das ruas brasileiras para o Assetto Corsa**
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb) ![Status](https://img.shields.io/badge/status-em%20prepara%C3%A7%C3%A3o-f0ad4e)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb)
 
 <img src="imagens/capa.jpg" width="100%">
 
@@ -13,7 +13,7 @@
 Aquele carro que você vê todo dia no trânsito, na garagem do vizinho ou nas fotos antigas da família. O NPC Brasil leva esses carros para a pista, com interior completo, painel que funciona e as cores de fábrica de cada um.
 
 > [!NOTE]
-> A versão **0.1.0** ainda está sendo preparada. Quando sair, o download fica em [**Releases**](../../releases).
+> O download da versão **0.1.0** está em [**Releases**](../../releases).
 
 ## Carros do Pack 1
 
@@ -23,7 +23,6 @@ Aquele carro que você vê todo dia no trânsito, na garagem do vizinho ou nas f
 | [Chevrolet Corsa Wind MPFI](#corsa) | 1997 | 1.0 | 60 cv | 904 kg |
 | [Chevrolet Celta Life](#celta) | 2009 | 1.0 | 77 cv | 890 kg |
 | [Peugeot 206 Selection](#206) | 2002 | 1.0 16V | 70 cv | 937 kg |
-| [Honda Fit LXL](#fit) | 2004 | 1.4 | 80 cv | 1.045 kg |
 | [Chevrolet Kadett GSi](#kadett) | 1993 | 2.0 | 121 cv | 1.100 kg |
 | [Honda Civic Si](#civic07) | 2007 | 2.0 i-VTEC | 192 cv | 1.322 kg |
 | [Honda Civic Si reestilizado](#civic10) | 2010 | 2.0 i-VTEC | 192 cv | 1.322 kg |
@@ -64,15 +63,6 @@ Nasceu do projeto Arara Azul, que inaugurou a fábrica de Gravataí. Simples, le
 O primeiro carro da fábrica de Porto Real. O Selection era a versão de entrada, a que pôs muita gente ao volante de um Peugeot pela primeira vez.
 
 **Cores:** Blanc Banquise · Bleu de Chine · Bleu Recife · Gris Aluminium · Noir · Rouge Lucifer
-
-<a id="fit"></a>
-### Honda Fit LXL 1.4 · 2004
-
-<img src="imagens/fit.jpg" width="100%">
-
-O tanque fica debaixo dos bancos da frente, e por isso cabe muito mais coisa nele do que o tamanho sugere. Econômico, espaçoso e difícil de quebrar.
-
-**Cores:** Milano Red · Satin Silver · Taffeta White · Vivid Blue Pearl
 
 <a id="kadett"></a>
 ### Chevrolet Kadett GSi 2.0 · 1993
@@ -139,8 +129,6 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 
 ## Como instalar
 
-*Tutorial provisório: pode mudar até o lançamento.*
-
 **1. Instale o CSP**, se ainda não tiver
 1. Abra o Content Manager.
 2. Vá em **Settings → Custom Shaders Patch**.
@@ -181,7 +169,7 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 
 ## Versões
 
-- **0.1.0** (em preparação): primeira versão pública, com os nove carros do Pack 1.
+- **0.1.0**: primeira versão pública, com os oito carros do Pack 1.
 
 ---
 
