@@ -4,7 +4,7 @@
 
 **Carros comuns das ruas brasileiras para o Assetto Corsa**
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb) [![Licença](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC%204.0-f0b400)](LICENSE)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb) [![Licença](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC%204.0-f0b400)](LICENSE) [![YouTube](https://img.shields.io/badge/YouTube-Paddock%20Secreto-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/@paddock_secreto)
 
 <img src="imagens/capa.jpg" width="100%">
 
@@ -179,6 +179,11 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 - **0.1.0**: primeira versão pública, com os oito carros do Pack 1. Os sons ainda são os do próprio Assetto Corsa.
 - **Próximas**: sons próprios para os carros, melhorias no modelo e correções. Ainda sem data.
 
+## Créditos
+
+- **Criação:** Ezequiel, do canal [Paddock Secreto](https://www.youtube.com/@paddock_secreto), com gameplays, desafios e histórias do automobilismo. Se curtiu o mod, passa lá e se inscreve!
+- **Homenagem:** canal [carro de review](https://www.youtube.com/@carrodereview), que inspirou o Uno CS Top "CDR" e os adesivos.
+
 ## Licença
 
 © 2026 Ezequiel Paddock Secreto. O NPC Brasil usa a licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) ([texto completo](LICENSE)).
@@ -192,7 +197,7 @@ A licença não inclui as marcas e os logotipos das montadoras nem os adesivos d
 
 <div align="center">
 
-Feito por **Ezequiel Paddock Secreto**
+Feito por **Ezequiel Paddock Secreto** · [YouTube](https://www.youtube.com/@paddock_secreto)
 
 <sub>Projeto de fã, gratuito e sem ligação com as montadoras nem com a Kunos Simulazioni. As marcas pertencem aos seus donos.</sub>
 
