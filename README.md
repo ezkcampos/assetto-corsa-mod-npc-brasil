@@ -6,7 +6,7 @@
 
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-2ea44f) ![Jogo](https://img.shields.io/badge/jogo-Assetto%20Corsa-c8102e) ![CSP](https://img.shields.io/badge/precisa%20de-CSP-1f6feb) ![Status](https://img.shields.io/badge/status-em%20prepara%C3%A7%C3%A3o-f0ad4e)
 
-<img src="imagens/gol.jpg" width="49%"> <img src="imagens/civic-si-2007.jpg" width="49%">
+<img src="imagens/capa.jpg" width="100%">
 
 </div>
 
@@ -112,6 +112,17 @@ Os adesivos espalhados pelos carros do pack também são uma homenagem ao canal.
 
 *Homenagem de fã, sem vínculo oficial com o canal.*
 
+## Vem aí: Linha Amarela
+
+<img src="imagens/linha-amarela/pedagio.jpg" width="100%">
+
+A próxima novidade é uma pista: a **Linha Amarela**, no Rio de Janeiro, para andar com os carros do pack no lugar deles. Ela ainda está em desenvolvimento, não vem neste download e não tem data para sair.
+
+<img src="imagens/linha-amarela/pedagio-do-alto.jpg" width="49%"> <img src="imagens/linha-amarela/passarela.jpg" width="49%">
+<img src="imagens/linha-amarela/serra.jpg" width="49%"> <img src="imagens/linha-amarela/tunel.jpg" width="49%">
+
+<sub>Capturas feitas dentro do jogo. O que aparece aqui pode mudar. Dados do mapa: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).</sub>
+
 ## O que você precisa
 
 | | Para quê |
@@ -119,10 +130,10 @@ Os adesivos espalhados pelos carros do pack também são uma homenagem ao canal.
 | [Assetto Corsa](https://store.steampowered.com/app/244210/) (PC) | O jogo |
 | [Content Manager](https://acstuff.club/app/) | Instalar os carros e o CSP com facilidade |
 | [Custom Shaders Patch (CSP)](https://acstuff.club/patch/) | Painel, setas, faróis e luz de ré dos carros |
-| [Japanese Pack](https://store.steampowered.com/app/467980/) (DLC) | Som dos dois Civic Si |
-| [Dream Pack 1](https://store.steampowered.com/app/347990/) (DLC) | Som do Uno |
+| [Japanese Pack](https://store.steampowered.com/app/467980/) (DLC, opcional) | Som dos dois Civic Si |
+| [Dream Pack 1](https://store.steampowered.com/app/347990/) (DLC, opcional) | Som do Uno |
 
-Os sons são do próprio Assetto Corsa, escolhidos pelo motor mais parecido com o de cada carro. Os outros seis carros usam sons do jogo base, sem precisar de DLC.
+Os sons são do próprio Assetto Corsa, escolhidos pelo motor mais parecido com o de cada carro. Eles não vêm no download: o `INSTALAR-SONS.bat` copia do seu jogo. Sem a DLC, o carro recebe um som do jogo base no lugar.
 
 O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda não foram testadas.
 
@@ -140,7 +151,12 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 2. Arraste o arquivo para a janela do Content Manager.
 3. Clique no menu de três riscos, no canto superior direito, e depois em **Install**.
 
-**3. Dirija**
+**3. Instale os sons** (sem isso os carros ficam mudos)
+1. Em [Releases](../../releases), baixe também o `INSTALAR-SONS.bat`. Ele também está dentro do ZIP.
+2. Dê dois cliques nele. Ele acha o jogo pela Steam e copia o som para cada carro.
+3. Se o Windows mostrar um aviso, é porque o arquivo veio da internet. Você pode abri-lo no Bloco de Notas e ler o que ele faz antes de rodar.
+
+**4. Dirija**
 1. Abra a lista de carros e procure por `Ezequiel Paddock Secreto`.
 2. Escolha o carro, a cor e a pista.
 
@@ -148,8 +164,9 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 <summary><b>Instalar sem o Content Manager</b></summary>
 
 1. Extraia o arquivo do pack.
-2. Copie as pastas que começam com `ez_` para `steamapps\common\assettocorsa\content\cars`.
-3. Abra o jogo. O CSP continua sendo necessário para o painel e as luzes.
+2. Copie a pasta `content` para dentro de `steamapps\common\assettocorsa`.
+3. Rode o `INSTALAR-SONS.bat`.
+4. Abra o jogo. O CSP continua sendo necessário para o painel e as luzes.
 
 </details>
 
@@ -158,7 +175,8 @@ O pack foi testado com o CSP **0.3.0-preview581**. Versões mais antigas ainda n
 | O que aconteceu | O que fazer |
 |---|---|
 | Painel apagado ou setas que não piscam | Confira se o CSP está instalado e ativo |
-| Civic Si ou Uno sem som | Confira se a DLC da tabela acima está instalada |
+| Carro sem som | Rode o `INSTALAR-SONS.bat` depois de instalar os carros |
+| O instalador de sons não achou o jogo | Cole o caminho da pasta `assettocorsa` quando ele pedir |
 | O carro não aparece na lista | Confira se a pasta `ez_...` está direto dentro de `content\cars` |
 
 ## Versões
