@@ -194,12 +194,14 @@ Canal: https://www.youtube.com/@paddock_secreto
 Download: https://github.com/ezkcampos/assetto-corsa-mod-npc-brasil
 ```
 
+**Vídeo e live monetizados estão liberados**, desde que tenham esse crédito. Vender o mod continua proibido.
+
 ## Licença
 
 © 2026 Ezequiel Paddock Secreto. O NPC Brasil usa a licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) ([texto completo](LICENSE)).
 
 - **Pode:** usar, modificar e compartilhar, com crédito para Ezequiel Paddock Secreto, link para a licença e aviso do que foi alterado.
-- **Não pode:** vender ou usar para fins comerciais.
+- **Não pode:** vender ou usar para fins comerciais. A exceção são vídeos e lives monetizados, liberados com o crédito.
 
 A licença não inclui as marcas e os logotipos das montadoras nem os adesivos do canal carro de review, que pertencem aos seus donos.
 
